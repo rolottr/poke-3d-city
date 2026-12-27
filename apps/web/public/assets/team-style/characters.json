@@ -1,0 +1,98 @@
+{
+  "sheet": "./assets/team-style/characters-sheet.webp",
+  "tile": 32,
+  "cols": 6,
+  "rows": 1,
+  "characters": [
+    {
+      "sprite": 18,
+      "key": "CUSTOM_M1",
+      "name": "Explorer",
+      "group": "Custom",
+      "sex": 0,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 0,
+      "row": 0
+    },
+    {
+      "sprite": 25,
+      "key": "CUSTOM_F1",
+      "name": "Chef",
+      "group": "Custom",
+      "sex": 1,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 1,
+      "row": 0
+    },
+    {
+      "sprite": 30,
+      "key": "CUSTOM_M2",
+      "name": "Traveler",
+      "group": "Custom",
+      "sex": 0,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 2,
+      "row": 0
+    },
+    {
+      "sprite": 380,
+      "key": "CUSTOM_M3",
+      "name": "Professor",
+      "group": "Custom",
+      "sex": 0,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 3,
+      "row": 0
+    },
+    {
+      "sprite": 132,
+      "key": "CUSTOM_F2",
+      "name": "Adventurer",
+      "group": "Custom",
+      "sex": 1,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 4,
+      "row": 0
+    },
+    {
+      "sprite": 224,
+      "key": "CUSTOM_F3",
+      "name": "Scout",
+      "group": "Custom",
+      "sex": 1,
+      "movements": [
+        "walk",
+        "run"
+      ],
+      "wardrobe": false,
+      "reserved": false,
+      "col": 5,
+      "row": 0
+    }
+  ]
+}

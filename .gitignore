@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local environment, logs, and build scratch
+.env
+.env.*
+.local/
+.cache/
+.ui-output/
+dist/
+*.log
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,470 @@
+{
+  "title": "Asturias · Picos de Europa",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-picos.hgm-map",
+  "mapId": 574,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      160,
+      32
+    ],
+    "owns": [
+      160,
+      32,
+      192,
+      128
+    ],
+    "passages": [
+      {
+        "x": 186,
+        "z": 101,
+        "dir": 0,
+        "to": [
+          179,
+          22
+        ]
+      },
+      {
+        "x": 180,
+        "z": 40,
+        "dir": 0,
+        "to": [
+          180,
+          38
+        ]
+      },
+      {
+        "x": 181,
+        "z": 40,
+        "dir": 0,
+        "to": [
+          181,
+          38
+        ]
+      },
+      {
+        "x": 182,
+        "z": 40,
+        "dir": 0,
+        "to": [
+          182,
+          38
+        ]
+      },
+      {
+        "x": 180,
+        "z": 43,
+        "dir": 0,
+        "to": [
+          180,
+          41
+        ]
+      },
+      {
+        "x": 181,
+        "z": 43,
+        "dir": 0,
+        "to": [
+          181,
+          41
+        ]
+      },
+      {
+        "x": 182,
+        "z": 43,
+        "dir": 0,
+        "to": [
+          182,
+          41
+        ]
+      },
+      {
+        "x": 180,
+        "z": 46,
+        "dir": 0,
+        "to": [
+          180,
+          44
+        ]
+      },
+      {
+        "x": 181,
+        "z": 46,
+        "dir": 0,
+        "to": [
+          181,
+          44
+        ]
+      },
+      {
+        "x": 182,
+        "z": 46,
+        "dir": 0,
+        "to": [
+          182,
+          44
+        ]
+      },
+      {
+        "x": 180,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          180,
+          56
+        ]
+      },
+      {
+        "x": 181,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          181,
+          56
+        ]
+      },
+      {
+        "x": 182,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          182,
+          56
+        ]
+      },
+      {
+        "x": 183,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          183,
+          56
+        ]
+      },
+      {
+        "x": 184,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          184,
+          56
+        ]
+      },
+      {
+        "x": 185,
+        "z": 58,
+        "dir": 0,
+        "to": [
+          185,
+          56
+        ]
+      },
+      {
+        "x": 175,
+        "z": 68,
+        "dir": 0,
+        "to": [
+          175,
+          66
+        ]
+      },
+      {
+        "x": 176,
+        "z": 68,
+        "dir": 0,
+        "to": [
+          176,
+          66
+        ]
+      },
+      {
+        "x": 177,
+        "z": 68,
+        "dir": 0,
+        "to": [
+          177,
+          66
+        ]
+      },
+      {
+        "x": 175,
+        "z": 71,
+        "dir": 0,
+        "to": [
+          175,
+          69
+        ]
+      },
+      {
+        "x": 176,
+        "z": 71,
+        "dir": 0,
+        "to": [
+          176,
+          69
+        ]
+      },
+      {
+        "x": 177,
+        "z": 71,
+        "dir": 0,
+        "to": [
+          177,
+          69
+        ]
+      },
+      {
+        "x": 175,
+        "z": 74,
+        "dir": 0,
+        "to": [
+          175,
+          72
+        ]
+      },
+      {
+        "x": 176,
+        "z": 74,
+        "dir": 0,
+        "to": [
+          176,
+          72
+        ]
+      },
+      {
+        "x": 177,
+        "z": 74,
+        "dir": 0,
+        "to": [
+          177,
+          72
+        ]
+      },
+      {
+        "x": 177,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          177,
+          87
+        ]
+      },
+      {
+        "x": 178,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          178,
+          87
+        ]
+      },
+      {
+        "x": 179,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          179,
+          87
+        ]
+      },
+      {
+        "x": 180,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          180,
+          87
+        ]
+      },
+      {
+        "x": 181,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          181,
+          87
+        ]
+      },
+      {
+        "x": 182,
+        "z": 89,
+        "dir": 0,
+        "to": [
+          182,
+          87
+        ]
+      },
+      {
+        "x": 177,
+        "z": 32,
+        "dir": 0,
+        "to": [
+          177,
+          31
+        ]
+      },
+      {
+        "x": 178,
+        "z": 32,
+        "dir": 0,
+        "to": [
+          178,
+          31
+        ]
+      },
+      {
+        "x": 179,
+        "z": 32,
+        "dir": 0,
+        "to": [
+          179,
+          31
+        ]
+      },
+      {
+        "x": 180,
+        "z": 32,
+        "dir": 0,
+        "to": [
+          180,
+          31
+        ]
+      },
+      {
+        "x": 181,
+        "z": 32,
+        "dir": 0,
+        "to": [
+          181,
+          31
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 15,
+    "z": 47,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "bulnes",
+      "title": "Bulnes",
+      "label": {
+        "es": "Bulnes",
+        "en": "Bulnes"
+      },
+      "x": 18,
+      "z": 76,
+      "dir": "down"
+    },
+    {
+      "key": "picos",
+      "title": "Picos de Europa",
+      "label": {
+        "es": "Picos de Europa",
+        "en": "Picos de Europa"
+      },
+      "x": 17,
+      "z": 52,
+      "dir": "down"
+    },
+    {
+      "key": "vendor-3",
+      "title": "Picos de Europa · the mountain guide (instructions)",
+      "x": 17,
+      "z": 52,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "vendor-4",
+      "title": "Bulnes · the villager by the hórreo (resources)",
+      "x": 18,
+      "z": 76,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "tronco-cares",
+      "title": "Picos · the logs across the Cares trail",
+      "x": 17,
+      "z": 48,
+      "dir": "up",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}

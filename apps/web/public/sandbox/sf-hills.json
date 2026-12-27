@@ -1,0 +1,1346 @@
+{
+  "title": "San Francisco · Hills and Bay",
+  "map": 174,
+  "editorMap": "/editor/maps/sf-hills.hgm-map",
+  "preview": true,
+  "mapId": 590,
+  "start": {
+    "x": 64,
+    "z": 221,
+    "dir": "up"
+  },
+  "zoom": 3,
+  "maxZoom": 8,
+  "fieldHeapKB": 8192,
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 779,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 780,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 781,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 782,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 783,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 784,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 785,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 786,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 787,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 788,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 789,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 790,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 791,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 792,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 793,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 794,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 795,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 796,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 797,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 798,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 799,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 800,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 801,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 802,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 803,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 804,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 805,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 806,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 807,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 808,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 809,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 810,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 811,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 812,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 813,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 814,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 815,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 816,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 817,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 818,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 819,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 820,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 821,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 822,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 823,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 824,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 825,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 826,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 827,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 828,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 829,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 830,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 831,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 832,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 833,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 834,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 835,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 836,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 837,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 838,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 839,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 840,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 841,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 842,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 843,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 844,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 845,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 846,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 847,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 848,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 849,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 850,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 851,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 852,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 853,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 854,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 855,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 856,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 857,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 858,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 859,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 860,
+      "area": 24,
+      "map": 174,
+      "title": "SF landmarks"
+    },
+    {
+      "land": 861,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    },
+    {
+      "land": 862,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    },
+    {
+      "land": 863,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    },
+    {
+      "land": 864,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    },
+    {
+      "land": 865,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    },
+    {
+      "land": 866,
+      "area": 67,
+      "map": 174,
+      "title": "SF city atlas and buildings"
+    }
+  ],
+  "landmarks": [
+    {
+      "key": "airport",
+      "name": "SFO · arrivals plaza",
+      "x": 219,
+      "z": 243,
+      "camera": {
+        "zoom": 3,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "SFO",
+      "title": "SFO · arrivals plaza"
+    },
+    {
+      "key": "coast-bridge",
+      "name": "Beach beneath the Golden Gate",
+      "x": 40,
+      "z": 143,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Beach beneath the Golden Gate"
+    },
+    {
+      "key": "coast-corner",
+      "name": "Coastal promenade · western turn",
+      "x": 17,
+      "z": 162,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Coastal promenade · western turn"
+    },
+    {
+      "key": "bay-lookout",
+      "name": "Eastern bay overlook",
+      "x": 236,
+      "z": 152,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Eastern bay overlook"
+    },
+    {
+      "key": "bay-view",
+      "name": "North shore · city and piers",
+      "x": 124,
+      "z": 160,
+      "camera": {
+        "zoom": 8,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "atlas": false,
+      "title": "North shore · city and piers"
+    },
+    {
+      "key": "overview",
+      "name": "Financial District · Transamerica",
+      "x": 184,
+      "z": 204,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 0
+      },
+      "atlas": true,
+      "atlasName": "Financial District",
+      "title": "Financial District · Transamerica"
+    },
+    {
+      "key": "profile",
+      "name": "Hill slope · front view",
+      "x": 64,
+      "z": 221,
+      "camera": {
+        "zoom": 4,
+        "yaw": 0,
+        "pitch": 2048
+      },
+      "atlas": false,
+      "title": "Hill slope · front view"
+    },
+    {
+      "key": "houses",
+      "name": "Four close Victorian houses",
+      "x": 64,
+      "z": 214,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Painted Ladies",
+      "title": "Four close Victorian houses"
+    },
+    {
+      "key": "upper",
+      "name": "Alamo Square · upper crossing",
+      "x": 44,
+      "z": 220,
+      "camera": {
+        "zoom": 3.5,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Alamo Square",
+      "title": "Alamo Square · upper crossing"
+    },
+    {
+      "key": "lower",
+      "name": "Hill street · lower crossing",
+      "x": 84,
+      "z": 220,
+      "camera": {
+        "zoom": 3.5,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Hill street · lower crossing"
+    },
+    {
+      "key": "garden",
+      "name": "Hill garden",
+      "x": 70,
+      "z": 230,
+      "camera": {
+        "zoom": 3.5,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Hill garden"
+    },
+    {
+      "key": "pier",
+      "name": "Pier 39",
+      "x": 174,
+      "z": 127,
+      "camera": {
+        "zoom": 4,
+        "yaw": 32768,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Pier 39",
+      "title": "Pier 39"
+    },
+    {
+      "key": "ferry",
+      "name": "Ferry Building",
+      "x": 225,
+      "z": 190,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Ferry Building",
+      "title": "Ferry Building"
+    },
+    {
+      "key": "alcatraz",
+      "name": "Alcatraz Island",
+      "x": 170,
+      "z": 94,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Alcatraz",
+      "title": "Alcatraz Island"
+    },
+    {
+      "key": "golden-gate",
+      "name": "Golden Gate · south shore",
+      "x": 48,
+      "z": 166,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Golden Gate · south shore"
+    },
+    {
+      "key": "bridge-middle",
+      "name": "Golden Gate · full span",
+      "x": 48,
+      "z": 96,
+      "camera": {
+        "zoom": 8,
+        "yaw": 8192,
+        "pitch": 0
+      },
+      "atlas": true,
+      "atlasName": "Golden Gate Bridge",
+      "title": "Golden Gate · full span"
+    },
+    {
+      "key": "marin",
+      "name": "Marin · Vista Point and café",
+      "x": 60,
+      "z": 26,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Vista Point",
+      "title": "Marin · Vista Point and café"
+    },
+    {
+      "key": "palace",
+      "name": "Palace of Fine Arts",
+      "x": 88,
+      "z": 174,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Palace of Fine Arts",
+      "title": "Palace of Fine Arts"
+    },
+    {
+      "key": "coit",
+      "name": "Coit Tower / Telegraph Hill",
+      "x": 188,
+      "z": 151,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Coit Tower",
+      "title": "Coit Tower / Telegraph Hill"
+    },
+    {
+      "key": "nob-hill",
+      "name": "Nob Hill · sloping streets",
+      "x": 147,
+      "z": 187,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Nob Hill",
+      "title": "Nob Hill · sloping streets"
+    },
+    {
+      "key": "lombard",
+      "name": "Lombard Street · Russian Hill",
+      "x": 136,
+      "z": 154,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Lombard Street",
+      "title": "Lombard Street · Russian Hill"
+    },
+    {
+      "key": "cableCars",
+      "name": "Powell & Market · cable car turntable",
+      "x": 157,
+      "z": 228,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Powell & Market",
+      "title": "Powell & Market · cable car turntable"
+    },
+    {
+      "key": "hyde-beach",
+      "name": "Hyde & Beach · bay turntable",
+      "x": 132,
+      "z": 136,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Hyde & Beach",
+      "title": "Hyde & Beach · bay turntable"
+    },
+    {
+      "key": "aquatic-park",
+      "name": "Aquatic Park · north bay beach",
+      "x": 117,
+      "z": 130,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Aquatic Park",
+      "title": "Aquatic Park · north bay beach"
+    },
+    {
+      "key": "ghirardelli",
+      "name": "Ghirardelli Square",
+      "x": 116,
+      "z": 143,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Ghirardelli Square",
+      "title": "Ghirardelli Square"
+    },
+    {
+      "key": "market",
+      "name": "Market Street · shops and plaza",
+      "x": 163,
+      "z": 227,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 40960,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Market Street",
+      "title": "Market Street · shops and plaza"
+    },
+    {
+      "key": "union",
+      "name": "Union Square · downtown plaza",
+      "x": 174,
+      "z": 218,
+      "camera": {
+        "zoom": 3.4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Union Square",
+      "title": "Union Square · downtown plaza"
+    },
+    {
+      "key": "beach",
+      "name": "Ocean Beach · sand and promenade",
+      "x": 15,
+      "z": 238,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Ocean Beach",
+      "title": "Ocean Beach · sand and promenade"
+    },
+    {
+      "key": "beach-upper",
+      "name": "Ocean Beach · upper access",
+      "x": 24,
+      "z": 195,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Ocean Beach · upper access"
+    },
+    {
+      "key": "academy",
+      "name": "California Academy of Sciences",
+      "x": 31,
+      "z": 192,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "California Academy of Sciences",
+      "title": "California Academy of Sciences"
+    },
+    {
+      "key": "mint",
+      "name": "Old Mint",
+      "x": 117,
+      "z": 242,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Old Mint",
+      "title": "Old Mint"
+    },
+    {
+      "key": "arrival",
+      "name": "SFO · arrivals plaza",
+      "x": 218,
+      "z": 244,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "SFO · arrivals plaza"
+    },
+    {
+      "key": "nico",
+      "name": "SFO · NICO",
+      "x": 224,
+      "z": 244,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "SFO · NICO"
+    },
+    {
+      "key": "pier39",
+      "name": "Pier 39 · rescue ferry",
+      "x": 174,
+      "z": 127,
+      "camera": {
+        "zoom": 4,
+        "yaw": 32768,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Pier 39 · rescue ferry"
+    },
+    {
+      "key": "presidio",
+      "name": "Fort Point",
+      "x": 62,
+      "z": 160,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Fort Point",
+      "title": "Fort Point"
+    },
+    {
+      "key": "goldenGate",
+      "name": "Golden Gate · south footway",
+      "x": 62,
+      "z": 160,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Golden Gate · south footway"
+    },
+    {
+      "key": "sausalito",
+      "name": "Marin · north landing",
+      "x": 60,
+      "z": 27,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": false,
+      "title": "Marin · north landing"
+    },
+    {
+      "key": "celebration",
+      "name": "Waterfront celebration",
+      "x": 218,
+      "z": 191,
+      "camera": {
+        "zoom": 4,
+        "yaw": 8192,
+        "pitch": 1024
+      },
+      "atlas": true,
+      "atlasName": "Embarcadero Plaza",
+      "title": "Waterfront celebration"
+    },
+    {
+      "key": "arrival-1",
+      "x": 218,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "arrival-2",
+      "x": 219,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "arrival-3",
+      "x": 217,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "nico-1",
+      "x": 224,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "nico-2",
+      "x": 225,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "nico-3",
+      "x": 223,
+      "z": 244,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "ferry-1",
+      "x": 174,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "ferry-2",
+      "x": 175,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "ferry-3",
+      "x": 173,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "alcatraz-1",
+      "x": 170,
+      "z": 94,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "alcatraz-2",
+      "x": 171,
+      "z": 94,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "alcatraz-3",
+      "x": 169,
+      "z": 94,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "pier39-1",
+      "x": 174,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "pier39-2",
+      "x": 175,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "pier39-3",
+      "x": 173,
+      "z": 127,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "presidio-1",
+      "x": 62,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "presidio-2",
+      "x": 63,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "presidio-3",
+      "x": 61,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "goldenGate-1",
+      "x": 62,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "goldenGate-2",
+      "x": 63,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "goldenGate-3",
+      "x": 61,
+      "z": 160,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "sausalito-1",
+      "x": 60,
+      "z": 27,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "sausalito-2",
+      "x": 61,
+      "z": 27,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "sausalito-3",
+      "x": 59,
+      "z": 27,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "cableCars-1",
+      "x": 157,
+      "z": 228,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "cableCars-2",
+      "x": 158,
+      "z": 228,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "cableCars-3",
+      "x": 156,
+      "z": 228,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "academy-1",
+      "x": 31,
+      "z": 192,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "academy-2",
+      "x": 32,
+      "z": 192,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "academy-3",
+      "x": 30,
+      "z": 192,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "mint-1",
+      "x": 117,
+      "z": 242,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "mint-2",
+      "x": 118,
+      "z": 242,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "mint-3",
+      "x": 116,
+      "z": 242,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "celebration-1",
+      "x": 218,
+      "z": 191,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "celebration-2",
+      "x": 219,
+      "z": 191,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "celebration-3",
+      "x": 217,
+      "z": 191,
+      "dir": "up",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "events": false,
+    "runningShoes": true
+  }
+}

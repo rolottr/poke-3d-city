@@ -1,0 +1,267 @@
+{
+  "title": "Taichung",
+  "map": 174,
+  "editorMap": "/editor/maps/taichung.hgm-map",
+  "start": {
+    "x": 100,
+    "z": 112,
+    "dir": "up"
+  },
+  "landmarks": [
+    {
+      "key": "station",
+      "name": "Taichung HSR station",
+      "x": 116,
+      "z": 114
+    },
+    {
+      "key": "fengjia",
+      "name": "Fengjia night market",
+      "x": 83,
+      "z": 62
+    },
+    {
+      "key": "teahouse",
+      "name": "Old town · old station",
+      "x": 153,
+      "z": 89
+    },
+    {
+      "key": "theater",
+      "name": "National Taichung Theater",
+      "x": 108,
+      "z": 48
+    },
+    {
+      "key": "park",
+      "name": "Theater park",
+      "x": 125,
+      "z": 67
+    },
+    {
+      "key": "rainbow",
+      "name": "Rainbow Village",
+      "x": 70,
+      "z": 85
+    },
+    {
+      "key": "gaomei",
+      "name": "Gaomei wetlands",
+      "x": 56,
+      "z": 76
+    },
+    {
+      "key": "cbd",
+      "name": "CBD Time Square · SEIDOR office",
+      "x": 121,
+      "z": 83
+    },
+    {
+      "key": "tc-guru",
+      "x": 121,
+      "z": 82,
+      "dir": "down",
+      "title": "SERGIO, tech lead of the Taichung office (the guru)",
+      "hidden": true
+    },
+    {
+      "key": "tc-office-1",
+      "x": 121,
+      "z": 84,
+      "dir": "up",
+      "title": "The team in front of SERGIO (a page load in the missions step)",
+      "hidden": true
+    },
+    {
+      "key": "tc-office-2",
+      "x": 120,
+      "z": 84,
+      "dir": "up",
+      "title": "The team in front of SERGIO",
+      "hidden": true
+    },
+    {
+      "key": "tc-office-3",
+      "x": 122,
+      "z": 84,
+      "dir": "up",
+      "title": "The team in front of SERGIO",
+      "hidden": true
+    },
+    {
+      "key": "tc-joy",
+      "x": 129,
+      "z": 56,
+      "dir": "down",
+      "title": "JOY, the tea house owner (orden)",
+      "hidden": true
+    },
+    {
+      "key": "tc-jason",
+      "x": 60,
+      "z": 60,
+      "dir": "down",
+      "title": "JASON, Fengjia stall (tests)",
+      "hidden": true
+    },
+    {
+      "key": "tc-william",
+      "x": 32,
+      "z": 76,
+      "dir": "down",
+      "title": "WILLIAM, Gaomei guide at the weather station (fuentes)",
+      "hidden": true
+    },
+    {
+      "key": "tc-ana",
+      "x": 108,
+      "z": 47,
+      "dir": "down",
+      "title": "ANNA, theater box office (limites)",
+      "hidden": true
+    },
+    {
+      "key": "tc-rick",
+      "x": 136,
+      "z": 118,
+      "dir": "down",
+      "title": "RICK, HSR station master (herramientas)",
+      "hidden": true
+    },
+    {
+      "key": "tc-chester",
+      "x": 70,
+      "z": 84,
+      "dir": "down",
+      "title": "CHESTER, Rainbow Village painter (parada)",
+      "hidden": true
+    },
+    {
+      "key": "tc-kevin",
+      "x": 184,
+      "z": 81,
+      "dir": "down",
+      "title": "KEVIN, the mole, in an alley of the old town east (the trap card)",
+      "hidden": true
+    },
+    {
+      "key": "tc-port-1",
+      "x": 22,
+      "z": 67,
+      "dir": "right",
+      "title": "The team on arrival at the port (the ambush)",
+      "hidden": true
+    },
+    {
+      "key": "tc-port-2",
+      "x": 22,
+      "z": 66,
+      "dir": "right",
+      "title": "The team on arrival at the port",
+      "hidden": true
+    },
+    {
+      "key": "tc-port-3",
+      "x": 22,
+      "z": 68,
+      "dir": "right",
+      "title": "The team on arrival at the port",
+      "hidden": true
+    },
+    {
+      "key": "tc-stage",
+      "x": 112,
+      "z": 46,
+      "dir": "down",
+      "title": "The launch party: JOY in front of the theater",
+      "hidden": true
+    },
+    {
+      "key": "tc-finale",
+      "x": 112,
+      "z": 50,
+      "dir": "up",
+      "title": "The launch party: the player in the crowd",
+      "hidden": true
+    },
+    {
+      "key": "tc-airport",
+      "x": 37,
+      "z": 18,
+      "dir": "down",
+      "title": "The airport's counter",
+      "hidden": true
+    },
+    {
+      "key": "tc-ship",
+      "x": 17,
+      "z": 59,
+      "dir": "down",
+      "title": "The MUSEL's sailor by its gangway (the ship back to Asturias)",
+      "hidden": true
+    },
+    {
+      "key": "airport",
+      "x": 37,
+      "z": 19,
+      "dir": "up",
+      "title": "Taichung Airport"
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "events": false,
+    "runningShoes": true
+  },
+  "fieldHeapKB": 512,
+  "assetBlocks": [
+    {
+      "land": 706,
+      "area": 22,
+      "map": 174,
+      "title": "Taichung landmark source 706"
+    },
+    {
+      "land": 707,
+      "area": 22,
+      "map": 174,
+      "title": "Taichung landmark source 707"
+    },
+    {
+      "land": 868,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung city models"
+    },
+    {
+      "land": 869,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung station and farm models"
+    },
+    {
+      "land": 870,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung market, homes and civic models"
+    },
+    {
+      "land": 871,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung landmarks: museum, old station, park, Rainbow Village"
+    },
+    {
+      "land": 872,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung landmark: the National Taichung Theater"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Taichung transit and coast models"
+    }
+  ]
+}

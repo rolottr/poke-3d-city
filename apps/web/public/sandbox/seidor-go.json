@@ -1,0 +1,21 @@
+{
+  "title": "Seidor GO",
+  "map": 187,
+  "editorMap": "/editor/maps/seidor-go.hgm-map",
+  "start": { "x": 7, "z": 9, "dir": "up" },
+  "landmarks": [
+    { "key": "desk-1", "title": "Puesto 1", "x": 7, "z": 9, "dir": "up" },
+    { "key": "desk-2", "title": "Puesto 2", "x": 3, "z": 9, "dir": "up" },
+    { "key": "desk-3", "title": "Puesto 3", "x": 11, "z": 9, "dir": "up" },
+    { "key": "albufera", "title": "Sala Albufera", "x": 22, "z": 7, "dir": "up" },
+    { "key": "albufera-door", "title": "Puerta de la sala Albufera", "x": 23, "z": 8, "dir": "up" },
+    { "key": "place-1", "title": "Mesa Albufera 1", "x": 20, "z": 7, "dir": "up" },
+    { "key": "place-2", "title": "Mesa Albufera 2", "x": 21, "z": 7, "dir": "up" },
+    { "key": "place-3", "title": "Mesa Albufera 3", "x": 22, "z": 7, "dir": "up" },
+    { "key": "lift-1", "title": "Ascensor 1", "x": 19, "z": 12, "dir": "up" },
+    { "key": "lift-2", "title": "Ascensor 2", "x": 18, "z": 12, "dir": "up" },
+    { "key": "lift-3", "title": "Ascensor 3", "x": 20, "z": 12, "dir": "up" },
+    { "key": "lift-corridor", "title": "Pasillo del ascensor", "x": 23, "z": 13, "dir": "left" }
+  ],
+  "rules": { "wildPokemon": false, "runningShoes": true }
+}

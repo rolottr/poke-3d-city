@@ -1,0 +1,199 @@
+{
+  "title": "Asturias · Covadonga",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-covadonga.hgm-map",
+  "mapId": 569,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      96,
+      0
+    ],
+    "owns": [
+      96,
+      0,
+      192,
+      32
+    ],
+    "passages": [
+      {
+        "x": 180,
+        "z": 22,
+        "dir": 0,
+        "to": [
+          185,
+          101
+        ]
+      },
+      {
+        "x": 96,
+        "z": 24,
+        "dir": 2,
+        "to": [
+          95,
+          24
+        ]
+      },
+      {
+        "x": 96,
+        "z": 25,
+        "dir": 2,
+        "to": [
+          95,
+          25
+        ]
+      },
+      {
+        "x": 177,
+        "z": 31,
+        "dir": 1,
+        "to": [
+          177,
+          32
+        ]
+      },
+      {
+        "x": 178,
+        "z": 31,
+        "dir": 1,
+        "to": [
+          178,
+          32
+        ]
+      },
+      {
+        "x": 179,
+        "z": 31,
+        "dir": 1,
+        "to": [
+          179,
+          32
+        ]
+      },
+      {
+        "x": 180,
+        "z": 31,
+        "dir": 1,
+        "to": [
+          180,
+          32
+        ]
+      },
+      {
+        "x": 181,
+        "z": 31,
+        "dir": 1,
+        "to": [
+          181,
+          32
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 47,
+    "z": 15,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "covadonga",
+      "title": "Lagos de Covadonga",
+      "label": {
+        "es": "Lagos de Covadonga",
+        "en": "Lakes of Covadonga"
+      },
+      "x": 16,
+      "z": 26,
+      "dir": "up"
+    },
+    {
+      "key": "vendor-2",
+      "title": "Covadonga · the retired miner by the lake (description)",
+      "x": 16,
+      "z": 26,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "tronco-pena",
+      "title": "Covadonga · the logs across the way through the rock",
+      "x": 61,
+      "z": 14,
+      "dir": "left",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}

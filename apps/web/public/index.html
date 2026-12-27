@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>POKE-3D-CITY</title>
+<meta name="description" content="Explore Valencia, Asturias, Taichung, and San Francisco in 3D right in your browser. Choose your trainer, orbit &amp; zoom freely, and enjoy custom regional chiptune soundtracks.">
+<link rel="canonical" href="https://poke-3d-city.vercel.app/">
+<meta name="theme-color" content="#0a222d">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="POKE-3D-CITY">
+<meta property="og:url" content="https://poke-3d-city.vercel.app/">
+<meta property="og:title" content="POKE-3D-CITY — 3D Explorable Cities in Your Browser">
+<meta property="og:description" content="Explore Valencia, Asturias, Taichung, and San Francisco in 3D right in your browser. Choose your trainer, orbit &amp; zoom freely, and enjoy custom regional chiptune soundtracks.">
+<meta property="og:image" content="https://poke-3d-city.vercel.app/og-image.jpg">
+<meta property="og:image:secure_url" content="https://poke-3d-city.vercel.app/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="POKE-3D-CITY logo over a sunlit Mediterranean coastal plaza">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@rolottr">
+<meta name="twitter:creator" content="@rolottr">
+<meta name="twitter:title" content="POKE-3D-CITY — 3D Explorable Cities in Your Browser">
+<meta name="twitter:description" content="Explore Valencia, Asturias, Taichung, and San Francisco in 3D right in your browser. Choose your trainer, orbit &amp; zoom freely, and enjoy custom regional chiptune soundtracks.">
+<meta name="twitter:image" content="https://poke-3d-city.vercel.app/og-image.jpg">
+<meta name="twitter:image:alt" content="POKE-3D-CITY logo over a sunlit Mediterranean coastal plaza">
+<link rel="preload" as="image" href="./assets/team-style/logo.webp" fetchpriority="high">
+<link rel="preload" as="image" href="./assets/team-style/backdrop.webp">
+<link rel="modulepreload" href="./app.js">
+<link rel="modulepreload" href="./sandbox/game-map.mjs">
+<link rel="preload" href="./build/hgcore.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
+<link rel="preload" href="./data/heartgold.json" as="fetch" type="application/json" crossorigin="anonymous">
+<link rel="preload" href="./build/editor/data.json" as="fetch" type="application/json" crossorigin="anonymous">
+<link rel="preload" href="./sandbox/valencia-city.json" as="fetch" type="application/json" crossorigin="anonymous">
+<link rel="preload" href="./editor/maps/valencia-city.hgm-map" as="fetch" type="application/octet-stream" crossorigin="anonymous">
+<style>
+html:not([data-locale-ready]) [data-i18n] { visibility:hidden; }
+body:not([data-entry-state="ready"]) #game-shell { visibility:hidden; }
+#startup-message:empty,.startup-footer:has(#startup-message:empty) { display:none; }
+#startup-cover { position:fixed;inset:0;z-index:200;background:#0a222d;color:#fff8ec;display:grid;place-items:center; }
+.startup-logo { display:block;width:100%;max-width:min(380px,84vw);height:auto; }
+body[data-entry-state="welcome"] #startup-cover,
+body[data-entry-state="ready"] #startup-cover { display:none; }
+</style>
+<link rel="stylesheet" href="./ui/game.css">
+<link rel="stylesheet" href="./ui/pages.css">
+<link rel="stylesheet" href="./showcase/showcase.css">
+</head>
+<body data-game-mode="boot" data-entry-state="loading" data-entry-policy="game">
+<section id="startup-cover" role="status" aria-live="polite" aria-label="Loading POKE-3D-CITY" data-i18n-aria-label="ui.loading_title">
+  <div class="startup-content">
+    <img class="startup-logo" src="./assets/team-style/logo.webp" alt="POKE-3D-CITY" width="960" height="255" fetchpriority="high" decoding="sync">
+    <span class="loading-ball" aria-hidden="true"></span>
+    <div class="startup-footer"><p id="startup-message"></p><span class="startup-bar" aria-hidden="true"><i></i></span></div>
+  </div>
+</section>
+<main id="game-shell">
+  <div id="game-column">
+    <div class="scene-heading game-page-header">
+      <h2 id="scene-title">POKE-3D-CITY</h2>
+      <button id="scene-back" class="panel-back" hidden><span aria-hidden="true">←</span><span data-i18n="ui.game">Game</span><kbd>Esc</kbd></button>
+    </div>
+    <div id="stage">
+      <canvas id="screen" width="512" height="768" aria-label="3D city showcase canvas"></canvas>
+      <pre id="overlay"></pre>
+      <nav id="showcase-hud" aria-label="Cities and navigation"></nav>
+      <aside id="hud-social" class="hud-social" aria-label="Social links" hidden>
+        <a id="hud-social-x" class="hud-social-link" href="https://x.com/rolottr" target="_blank" rel="noopener noreferrer" aria-label="X (@rolottr)" title="X (@rolottr)">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a id="hud-social-github" class="hud-social-link" href="https://github.com/rolottr/poke-3d-city" target="_blank" rel="noopener noreferrer" aria-label="GitHub (rolottr/poke-3d-city)" title="GitHub (rolottr/poke-3d-city)">
+          <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        </a>
+      </aside>
+      <span id="status" role="status" data-i18n="ui.starting_game">Starting game…</span>
+    </div>
+    <section id="left-panel" aria-label="Open game panel" data-i18n-aria-label="ui.open_game_panel" hidden></section>
+  </div>
+</main>
+<div id="settings-store" hidden>
+  <div id="settings-controls">
+    <div class="settings-column">
+      <section class="settings-block">
+        <h3 data-i18n="language.heading">Language</h3>
+        <div class="settings-row">
+          <label for="language-select" data-i18n="language.label">Interface language</label>
+          <select id="language-select" aria-label="Interface language" data-i18n-aria-label="language.label"></select>
+        </div>
+        <p data-i18n="language.scope">Changes controls and menus. Dialogue and game content keep their original text.</p>
+      </section>
+      <section class="settings-block">
+        <h3 data-i18n="ui.audio_and_view">Audio and view</h3>
+        <div class="settings-row settings-slider">
+          <label for="settings-volume" data-i18n="ui.volume">Volume</label>
+          <input id="settings-volume" type="range" min="0" max="100" step="5" value="100">
+          <output id="settings-volume-value" for="settings-volume">100%</output>
+        </div>
+        <div class="settings-row settings-slider">
+          <label for="settings-zoom" data-i18n="ui.zoom">Zoom</label>
+          <input id="settings-zoom" type="range" min="0" max="100" step="1" value="50">
+          <output id="settings-zoom-value" for="settings-zoom">100%</output>
+        </div>
+      </section>
+      <section class="settings-block">
+        <h3 data-i18n="ui.messages">Messages</h3>
+        <div class="settings-row">
+          <label for="message-speed" data-i18n="ui.message_speed">Message speed</label>
+          <select id="message-speed">
+            <option value="1" data-i18n="ui.1_original">1× · Original</option>
+            <option value="2" selected data-i18n="ui.2_fast">2× · Fast</option>
+            <option value="4" data-i18n="ui.4_very_fast">4× · Very fast</option>
+          </select>
+        </div>
+        <p data-i18n="ui.message_speed_help">Controls how fast game text appears. Saved in this browser.</p>
+      </section>
+      <section class="settings-block">
+        <h3 data-i18n="ui.graphics">Graphics</h3>
+        <div class="settings-row">
+          <label for="graphics-quality" data-i18n="ui.graphics_label">Picture</label>
+          <select id="graphics-quality">
+            <option value="full" selected data-i18n="ui.graphics_full">Full quality</option>
+            <option value="smooth" data-i18n="ui.graphics_smooth">Smooth · for slower laptops</option>
+          </select>
+        </div>
+        <p data-i18n="ui.graphics_help">Smooth draws the city at a lower resolution and without edge smoothing. It is lighter on the graphics chip. Saved in this browser.</p>
+      </section>
+      <section class="settings-block settings-tutorial-block">
+        <h3 id="settings-tutorial-heading">Controls guide</h3>
+        <div class="settings-row settings-tutorial-row">
+          <p id="settings-tutorial-help">Practice moving, rotating the camera, zooming, and recentering.</p>
+          <button id="settings-replay-tutorial" type="button">Replay controls guide</button>
+        </div>
+      </section>
+      <section class="settings-block settings-about-block">
+        <h3 data-i18n="ui.source_code">Source code</h3>
+        <div class="settings-row settings-about-row">
+          <p data-i18n="ui.github_help">POKE-3D-CITY is open source. View the code, credits, and upstream projects on GitHub.</p>
+          <a id="settings-github-link" class="settings-link-btn" href="https://github.com/rolottr/poke-3d-city" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            <span data-i18n="ui.github_cta">rolottr/poke-3d-city</span>
+          </a>
+        </div>
+      </section>
+    </div>
+    <section class="settings-block settings-keys">
+      <div class="settings-row">
+        <h3 data-i18n="ui.keys">Keys</h3>
+        <button id="keys-reset" type="button" data-i18n="ui.reset_keys">Reset keys</button>
+      </div>
+      <table id="keymap" aria-label="Keys" data-i18n-aria-label="ui.keys"></table>
+    </section>
+  </div>
+</div>
+<script type="module" src="./entry.js"></script>
+</body>
+</html>

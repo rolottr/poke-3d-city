@@ -1,0 +1,6 @@
+# Native Runtime Assets
+
+Prebuilt runtime files for **POKE-3D-CITY**, served directly by `apps/web/serve.mjs` during local development and unpacked into `dist/` by `npm run build` (`apps/web/build-static.mjs`) for static deployment:
+
+- `native/build/`: Compiled WebAssembly core (`hgcore.wasm.br`), runtime wrappers (`core.mjs.br`, `hgcore.mjs.br`, `rom_mods.mjs.br`), and editor metadata (`editor/data.json.br`), served at `/build/*`.
+- `native/data/`: Manifest (`heartgold.json`), hashed map catalogue (`catalogue-*.json.br`), and Brotli-compressed world (`hg/*.bin.br`) and binary 3D model (`modern/*.hgm.br`) bundles, served at `/data/*`. `gs_sound_data.sdat` in `c00` is deep-purged to keep only 12 core exploration UI/dialogue/door/ledge SFX (`1500 SELECT`, `1501 DECIDE`, `1504–1509`, `1532 WIN_OPEN`, `1546 DANSA`, `1586/1587 OPEN7/CLOSE7` re-pointed to `BANK[700]`), `BANK[700]`, and 3 live SWAVs in `WAR[700]` (`43`, `44`, `154`, with all 158 SWAV headers intact). All remaining songs, fanfares, jingles, cries, Asturias rain loops (`1592–1596`), and unused SFX are redirected to the 36 B looping-silence SSEQ (`FAT[7]`, `bnk = 700`, `vol = 0`); `BANK[750]`, `WAR[750]`, unused SFX/SWAV payloads, `SYMB` strings, and unused `INFO`/`FAT`/`GROUP` entries are purged or zeroed.

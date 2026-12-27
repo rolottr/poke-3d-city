@@ -1,0 +1,338 @@
+{
+  "title": "Asturias · Oviedo",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-uvieu.hgm-map",
+  "mapId": 568,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      0,
+      0
+    ],
+    "owns": [
+      0,
+      0,
+      96,
+      64
+    ],
+    "passages": [
+      {
+        "x": 0,
+        "z": 16,
+        "dir": 2,
+        "to": [
+          48,
+          112
+        ]
+      },
+      {
+        "x": 95,
+        "z": 24,
+        "dir": 3,
+        "to": [
+          96,
+          24
+        ]
+      },
+      {
+        "x": 95,
+        "z": 25,
+        "dir": 3,
+        "to": [
+          96,
+          25
+        ]
+      },
+      {
+        "x": 12,
+        "z": 63,
+        "dir": 1,
+        "to": [
+          12,
+          64
+        ]
+      },
+      {
+        "x": 13,
+        "z": 63,
+        "dir": 1,
+        "to": [
+          13,
+          64
+        ]
+      },
+      {
+        "x": 14,
+        "z": 63,
+        "dir": 1,
+        "to": [
+          14,
+          64
+        ]
+      },
+      {
+        "x": 15,
+        "z": 63,
+        "dir": 1,
+        "to": [
+          15,
+          64
+        ]
+      },
+      {
+        "x": 16,
+        "z": 63,
+        "dir": 1,
+        "to": [
+          16,
+          64
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 14,
+    "z": 16,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "constitucion",
+      "title": "Plaza de la Constitución",
+      "label": {
+        "es": "Plaza de la Constitución",
+        "en": "Plaza de la Constitución"
+      },
+      "x": 31,
+      "z": 57,
+      "dir": "down"
+    },
+    {
+      "key": "foncalada",
+      "title": "Fuente de Foncalada",
+      "label": {
+        "es": "Fuente de Foncalada",
+        "en": "Foncalada fountain"
+      },
+      "x": 66,
+      "z": 21,
+      "dir": "down"
+    },
+    {
+      "key": "reconquista",
+      "title": "Hotel de la Reconquista",
+      "label": {
+        "es": "Hotel de la Reconquista",
+        "en": "Hotel de la Reconquista"
+      },
+      "x": 7,
+      "z": 40,
+      "dir": "down"
+    },
+    {
+      "key": "escandalera",
+      "title": "Plaza de la Escandalera",
+      "label": {
+        "es": "Plaza de la Escandalera",
+        "en": "Plaza de la Escandalera"
+      },
+      "x": 52,
+      "z": 24,
+      "dir": "down"
+    },
+    {
+      "key": "fontan",
+      "title": "Plaza del Fontán",
+      "label": {
+        "es": "Plaza del Fontán",
+        "en": "Plaza del Fontán"
+      },
+      "x": 72,
+      "z": 58,
+      "dir": "down"
+    },
+    {
+      "key": "campo",
+      "title": "Campo de San Francisco",
+      "label": {
+        "es": "Campo de San Francisco",
+        "en": "Campo de San Francisco"
+      },
+      "x": 24,
+      "z": 36,
+      "dir": "down"
+    },
+    {
+      "key": "uria",
+      "title": "Calle Uría",
+      "label": {
+        "es": "Calle Uría",
+        "en": "Calle Uría"
+      },
+      "x": 30,
+      "z": 21,
+      "dir": "down"
+    },
+    {
+      "key": "catedral",
+      "title": "Catedral de Oviedo",
+      "label": {
+        "es": "Catedral de Oviedo",
+        "en": "Oviedo cathedral"
+      },
+      "x": 75,
+      "z": 47,
+      "dir": "up"
+    },
+    {
+      "key": "gascona",
+      "title": "Calle Gascona",
+      "label": {
+        "es": "Calle Gascona",
+        "en": "Gascona street"
+      },
+      "x": 81,
+      "z": 21,
+      "dir": "down"
+    },
+    {
+      "key": "estacion",
+      "title": "Estación de Oviedo",
+      "label": {
+        "es": "Estación de Oviedo",
+        "en": "Oviedo station"
+      },
+      "x": 14,
+      "z": 16,
+      "dir": "down"
+    },
+    {
+      "key": "asturias-1",
+      "title": "Oviedo · train arrival (station forecourt) 1",
+      "x": 14,
+      "z": 16,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "asturias-2",
+      "title": "Oviedo · train arrival (station forecourt) 2",
+      "x": 13,
+      "z": 16,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "asturias-3",
+      "title": "Oviedo · train arrival (station forecourt) 3",
+      "x": 15,
+      "z": 16,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "final-uvieu",
+      "title": "Oviedo · the cathedral square (finale)",
+      "x": 75,
+      "z": 47,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "vendor-1",
+      "title": "Gascona · the cider pourer (name)",
+      "x": 81,
+      "z": 21,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "uvieu-marinero",
+      "title": "Oviedo · the sailor in the gap to El Musel",
+      "x": 1,
+      "z": 16,
+      "dir": "right",
+      "hidden": true
+    },
+    {
+      "key": "uvieu-revisor",
+      "title": "Oviedo · the conductor at the station",
+      "x": 12,
+      "z": 14,
+      "dir": "down",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Asturias · Galería 7",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-galeria.hgm-map",
+  "mapId": 572,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      128,
+      96
+    ],
+    "owns": [
+      128,
+      96,
+      160,
+      128
+    ],
+    "passages": [
+      {
+        "x": 132,
+        "z": 111,
+        "dir": 0,
+        "to": [
+          19,
+          73
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 10,
+    "z": 16,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "galeria-7",
+      "title": "Galería 7",
+      "label": {
+        "es": "Galería 7",
+        "en": "Gallery 7"
+      },
+      "x": 9,
+      "z": 22,
+      "dir": "up"
+    },
+    {
+      "key": "galeria-directivo",
+      "title": "Galería 7 · the DIRECTIVO at the table",
+      "x": 10,
+      "z": 20,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "galeria-1",
+      "title": "Galería 7 · the team at the table 1",
+      "x": 9,
+      "z": 22,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "galeria-2",
+      "title": "Galería 7 · the team at the table 2",
+      "x": 8,
+      "z": 22,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "galeria-3",
+      "title": "Galería 7 · the team at the table 3",
+      "x": 10,
+      "z": 22,
+      "dir": "up",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}

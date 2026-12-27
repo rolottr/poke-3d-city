@@ -1,0 +1,50 @@
+/* Settings page in the navy style (ui/panels.js). */
+#game-column:has(#left-panel[data-view=settings]:not([hidden])){border-color:#0f1820;border-radius:20px;box-shadow:0 0 0 2px #0f1820;background:#22303c}
+@media(min-width:661px){#game-column:has(#left-panel[data-view=settings]:not([hidden])){min-height:0}}
+#left-panel[data-view=settings]{overflow:hidden;background:#22303c;color:#22303c;font-weight:400;box-shadow:inset 0 2px #3a4a58}
+#left-panel[data-view=settings]>:is(.panel-header,.panel-description){display:none}
+#left-panel[data-view=settings] .panel-content{display:flex;flex:1;min-height:0;width:100%;max-width:none;margin:0;padding:0}
+.ai-fit>.pg-view{position:absolute;left:50%;top:50%;width:1068px;height:748px;padding:16px;gap:12px;border-radius:0;background:none;transform:translate(-50%,-50%);transform-origin:50% 50%}
+.pg-head h2{margin:0}
+.pg-head .sx-title{line-height:1.1}
+#keymap kbd{display:inline-block;padding:0 5px;border:1px solid currentColor;border-radius:4px;background:none;color:inherit;font:11px "Courier New",Courier,monospace}
+
+/* Settings: index.html #settings-controls in two columns (language, sound & view, messages, graphics | keys) */
+.pg-settings #settings-controls{display:grid;flex:1;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:12px;min-height:0}
+.pg-settings .settings-column{display:flex;flex-direction:column;gap:12px;min-height:0;overflow:auto}
+.pg-settings .settings-block{display:flex;flex-direction:column;gap:10px;flex-shrink:0;min-width:0;margin:0;padding:14px 16px;border:4px solid #0f1820;border-radius:12px;background:#fbf6e9;color:#22303c;box-shadow:none}
+.pg-settings .settings-block h3{margin:0;color:#5e5232;font:400 16px/1.2 var(--pix)}
+.pg-settings .settings-block p{margin:0;color:#5e5232;font-size:12px;line-height:1.45}
+.pg-settings .settings-keys{min-height:0;overflow:auto}
+.settings-row{display:flex;align-items:center;gap:10px}
+.settings-row>label{white-space:nowrap}
+.settings-row>select{flex:1;min-width:0;min-height:36px;padding:0 8px;border:2px solid #22303c;border-radius:8px;background:#fff;color:#22303c;font:13px "Courier New",Courier,monospace}
+.settings-keys>.settings-row{justify-content:space-between}
+#left-panel .pg-settings #keys-reset{min-height:26px;padding:0 10px;border:2px solid #0f1820;border-radius:8px;background:#ffd76a;color:#22303c;font-size:12px;font-weight:700;white-space:nowrap}
+#left-panel .pg-settings #keys-reset:hover{background:#ffe48f}
+.settings-slider{gap:12px}
+.settings-slider>label{min-width:7ch}
+.settings-slider>output{min-width:4ch;text-align:right;font-variant-numeric:tabular-nums}
+.settings-slider>input[type=range]{--fill:50%;flex:1;min-width:0;height:22px;margin:0;padding:0;border:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.settings-slider>input[type=range]::-webkit-slider-runnable-track{box-sizing:border-box;height:8px;border:2px solid #0f1820;border-radius:999px;background:linear-gradient(90deg,#c84a4a var(--fill),#e6dcc3 var(--fill))}
+.settings-slider>input[type=range]::-webkit-slider-thumb{box-sizing:border-box;width:18px;height:18px;margin-top:-7px;border:2px solid #0f1820;border-radius:50%;background:#c84a4a;-webkit-appearance:none;appearance:none}
+.settings-slider>input[type=range]::-moz-range-track{box-sizing:border-box;height:8px;border:2px solid #0f1820;border-radius:999px;background:#e6dcc3}
+.settings-slider>input[type=range]::-moz-range-progress{height:8px;border-radius:999px;background:#c84a4a}
+.settings-slider>input[type=range]::-moz-range-thumb{width:14px;height:14px;border:2px solid #0f1820;border-radius:50%;background:#c84a4a}
+.settings-slider>input[type=range]:focus-visible{outline:3px solid #2f6fb0;outline-offset:2px}
+#keymap{width:100%;border-collapse:collapse;font-size:13px}
+#keymap td{padding:7px 8px;border-bottom:2px dashed #c9b276}
+#keymap td:first-child{white-space:nowrap}
+#keymap td:last-child{width:1%;text-align:right}
+#keymap kbd{margin-right:4px}
+#left-panel .pg-settings #keymap button{min-height:26px;padding:0 10px;border:2px solid #0f1820;border-radius:8px;background:#ffd76a;color:#22303c;font-size:12px;font-weight:700;white-space:nowrap}
+#left-panel .pg-settings #keymap button:hover{background:#ffe48f}
+#keymap .listening kbd{display:none}#keymap .listening:before{content:var(--key-listening,'Press a key…');color:#c84a4a}
+
+/* Narrow panel (phone, .is-flow): single scrollable column */
+#left-panel[data-view=settings]:has(.ai-fit.is-flow){overflow:auto}
+#left-panel[data-view=settings]:has(.ai-fit.is-flow) .panel-content{flex:1 0 auto}
+.ai-fit.is-flow:has(>.pg-view){flex:1 0 auto;overflow:visible}
+.ai-fit.is-flow>.pg-view{position:static;width:auto;height:auto;min-height:auto;padding:10px;transform:none}
+.is-flow .pg-settings #settings-controls{grid-template-columns:minmax(0,1fr)}
+.is-flow :is(.pg-settings .settings-column,.pg-settings .settings-keys){max-height:none;overflow:visible}

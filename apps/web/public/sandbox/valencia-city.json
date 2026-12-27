@@ -1,0 +1,421 @@
+{
+  "title": "Valencia",
+  "assetProfile": "valencia",
+  "map": 174,
+  "editorMap": "/editor/maps/valencia-city.hgm-map",
+  "startAtSigns": true,
+  "start": {
+    "x": 65,
+    "z": 34,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "aqua",
+      "title": "Aqua Multiespacio",
+      "label": {
+        "es": "Aqua Multiespacio",
+        "en": "Aqua Multiespacio"
+      },
+      "x": 65,
+      "z": 34,
+      "dir": "down"
+    },
+    {
+      "key": "stadium",
+      "title": "Plaza de Toros · bullring",
+      "label": {
+        "es": "Plaza de Toros",
+        "en": "Bullring"
+      },
+      "x": 24,
+      "z": 19,
+      "dir": "up"
+    },
+    {
+      "key": "beach",
+      "title": "Malvarrosa beach",
+      "label": {
+        "es": "Playa de la Malvarrosa",
+        "en": "Malvarrosa beach"
+      },
+      "x": 104,
+      "z": 26,
+      "dir": "down"
+    },
+    {
+      "key": "contest",
+      "title": "Paella contest · Malvarrosa",
+      "label": {
+        "es": "Concurso de paellas",
+        "en": "Paella contest"
+      },
+      "x": 105,
+      "z": 25,
+      "dir": "down"
+    },
+    {
+      "key": "turia",
+      "title": "Jardí del Turia · fountain",
+      "label": {
+        "es": "Jardí del Turia",
+        "en": "Turia gardens"
+      },
+      "x": 12,
+      "z": 63,
+      "dir": "down"
+    },
+    {
+      "key": "arts",
+      "title": "Ciutat de les Arts i les Ciències",
+      "label": {
+        "es": "Ciutat de les Arts i les Ciències",
+        "en": "City of Arts and Sciences"
+      },
+      "x": 95,
+      "z": 62,
+      "dir": "left"
+    },
+    {
+      "key": "bridge",
+      "title": "Pont de Serrans · bridge",
+      "label": {
+        "es": "Pont de Serrans",
+        "en": "Serrans bridge"
+      },
+      "x": 28,
+      "z": 42,
+      "dir": "down"
+    },
+    {
+      "key": "serranos",
+      "title": "Torres de Serranos · city gate",
+      "label": {
+        "es": "Torres de Serranos",
+        "en": "Serranos towers"
+      },
+      "x": 28,
+      "z": 84,
+      "dir": "down"
+    },
+    {
+      "key": "market",
+      "title": "Mercat Central",
+      "label": {
+        "es": "Mercat Central",
+        "en": "Central market"
+      },
+      "x": 64,
+      "z": 88,
+      "dir": "down"
+    },
+    {
+      "key": "reina",
+      "title": "Plaça de la Reina · square",
+      "label": {
+        "es": "Plaça de la Reina",
+        "en": "Plaça de la Reina"
+      },
+      "x": 78,
+      "z": 86,
+      "dir": "down"
+    },
+    {
+      "key": "shops",
+      "title": "Shop street",
+      "label": {
+        "es": "Calle de las tiendas",
+        "en": "Shop street"
+      },
+      "x": 30,
+      "z": 94,
+      "dir": "down"
+    },
+    {
+      "key": "station",
+      "title": "Estació del Nord · trains",
+      "label": {
+        "es": "Estación del Norte",
+        "en": "North Station"
+      },
+      "x": 99,
+      "z": 117,
+      "dir": "down"
+    },
+    {
+      "key": "aqua-1",
+      "title": "Aqua Multiespacio · intro 1",
+      "x": 65,
+      "z": 34,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "aqua-2",
+      "title": "Aqua Multiespacio · intro 2",
+      "x": 64,
+      "z": 34,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "aqua-3",
+      "title": "Aqua Multiespacio · intro 3",
+      "x": 66,
+      "z": 34,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "paella-guru",
+      "title": "Paella contest · DANNY JOHNNY",
+      "x": 105,
+      "z": 34,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "paella-1",
+      "title": "Paella contest · team 1",
+      "x": 105,
+      "z": 36,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-2",
+      "title": "Paella contest · team 2",
+      "x": 104,
+      "z": 36,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-3",
+      "title": "Paella contest · team 3",
+      "x": 106,
+      "z": 36,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-stage",
+      "title": "Paella contest · the stage",
+      "x": 105,
+      "z": 18,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "paella-crowd-1",
+      "title": "Paella contest · crowd 1",
+      "x": 105,
+      "z": 23,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-crowd-2",
+      "title": "Paella contest · crowd 2",
+      "x": 104,
+      "z": 23,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-crowd-3",
+      "title": "Paella contest · crowd 3",
+      "x": 106,
+      "z": 23,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "paella-finale",
+      "title": "Paella contest · the finale",
+      "x": 105,
+      "z": 25,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "vendor-1",
+      "x": 24,
+      "z": 9,
+      "dir": "down",
+      "title": "Contest people · LUCERO, input data (in the middle of the bullring, facing its gate)",
+      "hidden": true
+    },
+    {
+      "key": "vendor-2",
+      "x": 17,
+      "z": 64,
+      "dir": "up",
+      "title": "Contest people · free (the Turia gardens, south of the Palau de la Música)",
+      "hidden": true
+    },
+    {
+      "key": "vendor-3",
+      "x": 95,
+      "z": 59,
+      "dir": "up",
+      "title": "Contest people · MARÍA, format (the riverbed by the Ciutat de les Arts)",
+      "hidden": true
+    },
+    {
+      "key": "vendor-4",
+      "x": 33,
+      "z": 83,
+      "dir": "down",
+      "title": "Contest people · ESTHER, goal (Torres de Serranos)",
+      "hidden": true
+    },
+    {
+      "key": "vendor-5",
+      "x": 65,
+      "z": 87,
+      "dir": "down",
+      "title": "Contest people · QUER, constraints (the pavement in front of the Mercat Central, west of its door)",
+      "hidden": true
+    },
+    {
+      "key": "vendor-6",
+      "x": 103,
+      "z": 118,
+      "dir": "down",
+      "title": "Contest people · ÁNGELA, context (Estació del Nord)",
+      "hidden": true
+    },
+    {
+      "key": "train-1",
+      "title": "Estació del Nord · platform 1",
+      "x": 99,
+      "z": 118,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "train-2",
+      "title": "Estació del Nord · platform 2",
+      "x": 98,
+      "z": 118,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "train-3",
+      "title": "Estació del Nord · platform 3",
+      "x": 100,
+      "z": 118,
+      "dir": "up",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "events": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 628,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 628"
+    },
+    {
+      "land": 629,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 629"
+    },
+    {
+      "land": 630,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 630"
+    },
+    {
+      "land": 560,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 560"
+    },
+    {
+      "land": 631,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 631"
+    },
+    {
+      "land": 632,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 632"
+    },
+    {
+      "land": 633,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 633"
+    },
+    {
+      "land": 565,
+      "area": 21,
+      "map": 174,
+      "title": "Valencia landmark source 565"
+    },
+    {
+      "land": 867,
+      "area": 68,
+      "map": 174,
+      "title": "Valencia zebra crossings",
+      "ground": true,
+      "uv": true
+    }
+  ],
+  "mapId": 560,
+  "city": {
+    "key": "valencia-city",
+    "origin": [
+      0,
+      0
+    ],
+    "entrances": [
+      {
+        "key": "office",
+        "dir": 0,
+        "to": "seidor-go",
+        "out": [
+          65,
+          33
+        ],
+        "x": 64,
+        "z": 33
+      },
+      {
+        "key": "office",
+        "dir": 0,
+        "to": "seidor-go",
+        "out": [
+          65,
+          33
+        ],
+        "x": 65,
+        "z": 33
+      },
+      {
+        "key": "office",
+        "dir": 0,
+        "to": "seidor-go",
+        "out": [
+          65,
+          33
+        ],
+        "x": 66,
+        "z": 34
+      }
+    ]
+  },
+  "fieldHeapKB": 8192
+}

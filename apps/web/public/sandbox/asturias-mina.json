@@ -1,0 +1,216 @@
+{
+  "title": "Asturias · Pozu Sotón",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-mina.hgm-map",
+  "mapId": 571,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      0,
+      64
+    ],
+    "owns": [
+      0,
+      64,
+      32,
+      96
+    ],
+    "passages": [
+      {
+        "x": 18,
+        "z": 72,
+        "dir": 0,
+        "to": [
+          133,
+          111
+        ]
+      },
+      {
+        "x": 12,
+        "z": 64,
+        "dir": 0,
+        "to": [
+          12,
+          63
+        ]
+      },
+      {
+        "x": 13,
+        "z": 64,
+        "dir": 0,
+        "to": [
+          13,
+          63
+        ]
+      },
+      {
+        "x": 14,
+        "z": 64,
+        "dir": 0,
+        "to": [
+          14,
+          63
+        ]
+      },
+      {
+        "x": 15,
+        "z": 64,
+        "dir": 0,
+        "to": [
+          15,
+          63
+        ]
+      },
+      {
+        "x": 16,
+        "z": 64,
+        "dir": 0,
+        "to": [
+          16,
+          63
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 16,
+    "z": 16,
+    "dir": "down"
+  },
+  "landmarks": [
+    {
+      "key": "bocamina",
+      "title": "Castillete del Pozu Sotón",
+      "label": {
+        "es": "Castillete del Pozu Sotón",
+        "en": "Pozu Sotón headframe"
+      },
+      "x": 20,
+      "z": 10,
+      "dir": "down"
+    },
+    {
+      "key": "pueblo",
+      "title": "Pozu Sotón",
+      "label": {
+        "es": "Pozu Sotón",
+        "en": "Pozu Sotón"
+      },
+      "x": 12,
+      "z": 24,
+      "dir": "down"
+    },
+    {
+      "key": "vendor-5",
+      "title": "Pozu Sotón · the miner by the rails (scripts)",
+      "x": 12,
+      "z": 24,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "mina-guru",
+      "title": "Cuenca minera · SKILLED at the headframe",
+      "x": 20,
+      "z": 10,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "mina-1",
+      "title": "Cuenca minera · the team in front of SKILLED 1",
+      "x": 20,
+      "z": 12,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "mina-2",
+      "title": "Cuenca minera · the team in front of SKILLED 2",
+      "x": 19,
+      "z": 12,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "mina-3",
+      "title": "Cuenca minera · the team in front of SKILLED 3",
+      "x": 21,
+      "z": 12,
+      "dir": "up",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "poke-3d-city",
+  "private": true,
+  "description": "Standalone 3D cities showcase with character customization and interactive exploration",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node apps/web/build-static.mjs",
+    "start": "node apps/web/serve.mjs",
+    "dev": "node apps/web/serve.mjs"
+  }
+}

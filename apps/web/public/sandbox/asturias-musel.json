@@ -1,0 +1,184 @@
+{
+  "title": "Asturias · El Musel",
+  "map": 174,
+  "editorMap": "/editor/maps/asturias-musel.hgm-map",
+  "mapId": 573,
+  "city": {
+    "key": "asturias-city",
+    "origin": [
+      32,
+      96
+    ],
+    "owns": [
+      32,
+      96,
+      96,
+      160
+    ],
+    "passages": [
+      {
+        "x": 48,
+        "z": 112,
+        "dir": 0,
+        "to": [
+          2,
+          16
+        ]
+      }
+    ]
+  },
+  "start": {
+    "x": 23,
+    "z": 24,
+    "dir": "up"
+  },
+  "landmarks": [
+    {
+      "key": "el-musel",
+      "title": "Puerto de El Musel",
+      "label": {
+        "es": "Puerto de El Musel",
+        "en": "El Musel port"
+      },
+      "x": 23,
+      "z": 24,
+      "dir": "up"
+    },
+    {
+      "key": "musel-guru",
+      "title": "El Musel · ALFREDO on the quay",
+      "x": 22,
+      "z": 22,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "musel-manu",
+      "title": "El Musel · MANU on the quay",
+      "x": 24,
+      "z": 22,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "musel-1",
+      "title": "El Musel · the team on the quay 1",
+      "x": 23,
+      "z": 24,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "musel-2",
+      "title": "El Musel · the team on the quay 2",
+      "x": 22,
+      "z": 24,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "musel-3",
+      "title": "El Musel · the team on the quay 3",
+      "x": 24,
+      "z": 24,
+      "dir": "up",
+      "hidden": true
+    },
+    {
+      "key": "musel-taiwan-1",
+      "title": "El Musel · back from Taiwan 1",
+      "x": 27,
+      "z": 22,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "musel-taiwan-2",
+      "title": "El Musel · back from Taiwan 2",
+      "x": 26,
+      "z": 22,
+      "dir": "down",
+      "hidden": true
+    },
+    {
+      "key": "musel-taiwan-3",
+      "title": "El Musel · back from Taiwan 3",
+      "x": 28,
+      "z": 22,
+      "dir": "down",
+      "hidden": true
+    }
+  ],
+  "rules": {
+    "wildPokemon": false,
+    "runningShoes": true
+  },
+  "assetBlocks": [
+    {
+      "land": 775,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 775"
+    },
+    {
+      "land": 776,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 776"
+    },
+    {
+      "land": 777,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 777"
+    },
+    {
+      "land": 778,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias landmark source 778"
+    },
+    {
+      "land": 873,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 873"
+    },
+    {
+      "land": 874,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 874"
+    },
+    {
+      "land": 875,
+      "area": 24,
+      "map": 174,
+      "title": "Oviedo model source 875"
+    },
+    {
+      "land": 876,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 876"
+    },
+    {
+      "land": 877,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 877"
+    },
+    {
+      "land": 878,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 878"
+    },
+    {
+      "land": 879,
+      "area": 24,
+      "map": 174,
+      "title": "Asturias model source 879"
+    }
+  ]
+}
